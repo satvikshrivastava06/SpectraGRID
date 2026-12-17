@@ -1,4 +1,4 @@
-# ⚡ SpectraGRID — Autonomous Solar & Energy Asset Intelligence Platform
+# ⚡ SpectraGRID - Autonomous Solar & Energy Asset Intelligence Platform
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](#license)
 [![CI](https://github.com/satvikshrivastava06/SpectraGRID/actions/workflows/ci.yml/badge.svg)](https://github.com/satvikshrivastava06/SpectraGRID/actions/workflows/ci.yml)
